@@ -25,7 +25,7 @@ The market is complex because of its **seven-step value chain**. A cannabis flow
 
 Europe's market is accelerating, and Germany is its engine. Europe generated roughly **€1 to 1.5 billion in 2024**, up from €516 million a year earlier. Forecasts point to €2.5 billion by 2027.
 
-Worldwide, medical cannabis has become one of the fastest-growing segments in global healthcare. The market is scaling from roughly **$22 to 25 billion in 2024** toward a projected **$130 to 159 billion by 2033**. That is a compound annual growth rate of around 22%. The direction is clear. The speed depends on how regulators move. About **50 countries** now permit medical cannabis in some form, and eight have also legalised recreational use, Canada and Germany among them. The US sits in the middle: medically legal in 38 states, recreationally legal in 24, yet still federally prohibited. It still commands more than 45% of global revenue.
+Worldwide, medical cannabis has become one of the fastest-growing segments in global healthcare. The market is scaling from roughly **$22 to 25 billion in 2024** toward a projected **$130 to 159 billion by 2033**. That is a compound annual growth rate of around 22%. The direction is clear. The speed depends on how regulators move. About **50 countries** now permit medical cannabis in some form, and eight have also legalised recreational use, Canada and Germany among them. The US sits in the middle: medically legal in 38 states, recreationally legal in 24, yet still federally prohibited. Even so, North America commands more than 45% of global revenue.
 
 The sections below move from the global and European markets to Germany and its value chain, then compare and profile seven companies.
 
@@ -43,7 +43,7 @@ The sections below move from the global and European markets to Germany and its 
 
 ![Cannabis Legalisation: World](world_cannabis_map.jpg)
 
-> **Interactive visual** [available](./cannabis_world_map.html) for more details on other value chain roles. Download the HTML file and open it in a browser.
+> **Interactive visual** [available](./cannabis_world_map.html) with a world view and a Europe view. Hover over a country to see its legal status and a short note. Download the HTML file and open it in a browser.
 
 ### Market revenue
 
@@ -257,7 +257,7 @@ The **regulatory risk for patients** in 2026 is the proposed MedCanG amendment, 
 |---|---|---|---|
 | Founded | 2020 (Leipzig) | ~2022 (Hamburg/Malta) | 2020 (Frankfurt) |
 | Model | Fully integrated | Pure platform | Holding + Telemedicine |
-| Patients | 73,000 (2024) | >1 m treated (Feb 2025) | Tens of thousands/month |
+| Patients | 73,000 (2024) | >1 m treated (Feb 2025) | Tens of thousands/month (patients, pharmacies, doctors and wholesalers together) |
 | Strength | Germany's largest cannabis pharmacy + wholesale | Questionnaire prescription, price | eRx pioneer, data assets |
 | Prescription fee | Via CanDoc | €18 (first & repeat) | €25-70 first consultation |
 | Rating | n/a | 4.8 Google / 4.7 Trustpilot | n/a |
@@ -410,7 +410,6 @@ By far the most transparent data situation due to its listing. Strongest revenue
 
 - **Oct 2021:** >160 employees; revenue projection of €5 m for 2021
 - **From April 2024:** Revenue tripled vs. the months before reclassification (Kouparanis, July 2024)
-- Current employee count: last communicated as "250+" (date of this figure unclear, likely 2022/2023)
 
 #### Funding
 
@@ -430,7 +429,7 @@ By far the most transparent data situation due to its listing. Strongest revenue
 
 #### Assessment
 
-Strongest strategic differentiator: the only fully D2C-oriented company with a data advantage from treatment histories. Revenue figures not publicly disclosed. The "250 employees" figure is hard to contextualise without a clear date.
+Strongest strategic differentiator: the only fully D2C-oriented company with a data advantage from treatment histories. Revenue figures not publicly disclosed.
 
 ### 6. Grünhorn Group in Leipzig
 
