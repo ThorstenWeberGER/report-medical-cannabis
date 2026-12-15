@@ -20,9 +20,9 @@ Follow these steps in order:
   ```bash
     cp *.jsx src/
   ```
-* Optionally, edit src/App.css to show different jsx files:
-  ```bash
-  -- add jsx files here and import them, then add them to the views object below
+* Optionally, edit src/App.jsx to show different jsx files:
+  ```jsx
+  // add jsx files here and import them, then add them to the views object below
 
   import ValueChain from './cannabis_value_chain_DE'
   import WorldMap from './cannabis_world_map'
