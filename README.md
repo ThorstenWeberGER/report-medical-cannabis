@@ -136,7 +136,7 @@ The key driver is the MedCanG, in force since 1 April 2024. It removed cannabis 
 | Metric | 2023 | 2024 | 2025 |
 |---|---|---|---|
 | Import volume (DE) | 32 t | 72 t | ~140 t (annual estimate) |
-| Specialised pharmacies | ~50 | ~250 | 250+ |
+| Specialised pharmacies | n/a | ~50 (Apr) | 250+ (Apr) |
 | Average price/gram | ~€9.98 | ~€9.06 (Nov: €8.35) | Continuing to fall |
 | Market volume (DE) | n/a | n/a | ~€1 bn |
 | Prescriptions (indexed) | Baseline | +1,000% (Dec vs. Jan) | +3,300% vs. Mar 2024 |

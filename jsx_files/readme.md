@@ -1,6 +1,6 @@
 # Interactive jsx documents
 
-The interactive jsx documents are the basis for the HTML files in the root folder. You first generate an interactive jsx visualization with Claude, then ask Claude to convert it into HTML for easier viewing.
+The interactive jsx documents are the basis for the HTML files in the root folder. The `.jsx` source files are not in this repository; the HTML files in the root are the viewable output. You first generate an interactive jsx visualization with Claude, then ask Claude to convert it into HTML for easier viewing.
 
 A dev server is also convenient: it generates the HTML pages instantly for viewing.
 
