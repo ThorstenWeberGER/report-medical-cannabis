@@ -1,11 +1,14 @@
 # Interactive jsx documents
 
-They are the basis for the HTML files in the root folder. You first generate interactive jsx visualization with Claude, then ask to convert into HTML for easier viewing.
+The interactive jsx documents are the basis for the HTML files in the root folder. You first generate an interactive jsx visualization with Claude, then ask Claude to convert it into HTML for easier viewing.
 
-Also comfortable is a dev server for generating HTML pages instantly for viewing.
+A dev server is also convenient: it generates the HTML pages instantly for viewing.
 
-## Steps:
-* installation of vite (presenting layer)
+## How to view the jsx files in a dev server
+
+Follow these steps in order:
+
+* Install Vite (presenting layer):
 
     ```bash
     cd your-folder
@@ -13,11 +16,11 @@ Also comfortable is a dev server for generating HTML pages instantly for viewing
     npm install
     npm install d3
     ```
-* copy the fsx files into the src/ folder
+* Copy the jsx files into the src/ folder:
   ```bash
     cp *.jsx src/
   ```
-* evtl. edit src/App.css to show different jsx files
+* Optionally, edit src/App.css to show different jsx files:
   ```bash
   -- add jsx files here and import them, then add them to the views object below
 
@@ -29,7 +32,7 @@ Also comfortable is a dev server for generating HTML pages instantly for viewing
     ValueChain: <ValueChain />,
   }
   ```
-* run the dev server and open localhost in browser
+* Run the dev server and open localhost in your browser:
     ```bash
     npm run dev
     ```
