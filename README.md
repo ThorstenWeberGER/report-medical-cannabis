@@ -1,3 +1,5 @@
+![Cannabis Market: a market report on global, European and German medical cannabis with company profiles 2024 to 2026, as of May 2026. It covers regulation, market size, the 7-step German value chain, 7 company profiles and 10 key sources. The right side shows the report's own Europe legalisation map: Germany, the Czech Republic and Luxembourg in green (recreational legal), most other countries in blue (medical legal)](docs/hero-banner.png)
+
 # Cannabis market: global, Europe and Germany, with company profiles 2024-2026
 
 > **As of:** May 2026. Compiled from publicly available sources: company disclosures, Handelsblatt, Pharmazeutische Zeitung, Prohibition Partners, Statista and stock exchange reports.  
